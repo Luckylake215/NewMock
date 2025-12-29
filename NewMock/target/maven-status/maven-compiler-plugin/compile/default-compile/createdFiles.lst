@@ -1,0 +1,4 @@
+com\example\NewMock\controller\MainController.class
+com\example\NewMock\NewMockApplication.class
+com\example\NewMock\model\ResponseDTO.class
+com\example\NewMock\model\RequestDTO.class
